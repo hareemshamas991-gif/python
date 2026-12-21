@@ -1,0 +1,6 @@
+print ("Hello, world!")
+print ("My name is Alex.")
+print ("I love playing soccer.\n")
+print ("The result of 3 + 5 is:", 3 + 5)
+print ("The result of 10 + 20 is:", 10 + 20)
+print ("10 + 20 ")
